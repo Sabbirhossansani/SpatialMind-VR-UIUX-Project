@@ -4,7 +4,7 @@ SpatialMind VR is a cross-platform UI/UX project and WebXR companion application
 
 Unlike traditional 2D whiteboard software that creates canvas clutter and excludes non-VR users, SpatialMind VR bridges the gap by offering a synchronized 3D spatial workspace.
 
-
+---
 
 ## 🌐 Live Project
 🔗 **Live Interactive Companion Prototype:**  
@@ -12,12 +12,12 @@ Unlike traditional 2D whiteboard software that creates canvas clutter and exclud
 
 The live prototype demonstrates the 3D canvas navigation, AI node expansion, hands-free voice dictation, and the live VR lens simulator.
 
-
+---
 
 ## 🎥 Project Demonstration
-▶️ **[Watch the SpatialMind VR Demo Video]([https://drive.google.com/file/d/your-google-drive-link/view](https://drive.google.com/file/d/1ZQY5DLuuZ0SRFUT-9CxnhV8TdKnMPg4u/view?usp=sharing))**
+▶️ **[Watch the SpatialMind VR Demo Video](https://drive.google.com/file/d/1ZQY5DLuuZ0SRFUT-9CxnhV8TdKnMPg4u/view?usp=sharing)**
 
-
+---
 
 ## 📱 Project Overview
 SpatialMind VR focuses on delivering seamless cross-platform parity between desktop laptop users and VR headset wearers.
@@ -27,7 +27,7 @@ SpatialMind VR focuses on delivering seamless cross-platform parity between desk
 * **AI Assistance:** Automated 3D sub-node generation (`✨ AI Suggest`).
 * **Hands-Free Input:** Speech-to-text dictation (`🎙️ Voice Note`).
 
-
+---
 
 ## ✨ Key Features
 * 🌌 **Interactive 3D Spatial Canvas** (Orbit, Pan, Zoom)
@@ -38,14 +38,14 @@ SpatialMind VR focuses on delivering seamless cross-platform parity between desk
 * 🏷️ **Slide-Out Inspector Drawer & Metadata Editor**
 * 📤 **One-Click Session Exporting** (JSON Graph & PNG Image)
 
-
+---
 
 ## 🎨 UI/UX Design Language
 * **Design Style:** Dark Glassmorphism with deep space background (`#0B0F19`).
 * **Primary Color Tokens:** Neon Cyan (`#00F2FE`), Electric Purple (`#4FACFE`), Emerald Green (`#10B981`).
 * **Typography:** Inter / SF Pro Display with crisp visual hierarchy.
 
-
+---
 
 ## 🛠️ Technologies & Tools
 * **Design & Prototyping:** Figma, Figma Make
@@ -54,7 +54,7 @@ SpatialMind VR focuses on delivering seamless cross-platform parity between desk
 * **Voice & AI Engine:** Web Speech API, Graph LLM Prompt Expansion
 * **Build Tool:** Vite
 
-
+---
 
 ## 📂 Project Structure
 ```text
