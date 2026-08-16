@@ -15,7 +15,7 @@ The live prototype demonstrates the 3D canvas navigation, AI node expansion, han
 
 
 ## 🎥 Project Demonstration
-▶️ **[Watch the SpatialMind VR Demo Video](https://drive.google.com/file/d/your-google-drive-link/view)**
+▶️ **[Watch the SpatialMind VR Demo Video]([https://drive.google.com/file/d/your-google-drive-link/view](https://drive.google.com/file/d/1ZQY5DLuuZ0SRFUT-9CxnhV8TdKnMPg4u/view?usp=sharing))**
 
 
 
