@@ -1,0 +1,10 @@
+{
+  "description": "Collaborate in real-time on a spatial mind map with users in VR, utilizing an intuitive desktop interface that enhances organization and communication.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
